@@ -6,7 +6,7 @@ OpenTSx: Streaming Time-Series-Analysis (TSA) for the cloud.
 
 See the sidebar for a list of subjects.
 
-## Creation of time series datasets
+# Creation of time series datasets
 In order to analyse time series data it is essential to prepare the raw data for efficient access.
 You have to _'bring data in shape'_, so that algorithms can safely process the data while keeping the real meaning.
 
