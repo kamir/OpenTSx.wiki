@@ -1,26 +1,35 @@
-# Welcome to the OpenTSx wiki!
+# Welcome to the OpenTSx wWiki!
 
-OpenTSx: Streaming Time-Series-Analysis (TSA) for the cloud 
+OpenTSx: Streaming Time-Series-Analysis (TSA) for the cloud. 
 
-Welcome to the OpenTSx wiki! 
+**Welcome to the OpenTSx Wiki! **
 
 See the sidebar for a list of subjects.
 
 ## Creation of time series datasets
-In order to analyze time series it is essential to prepare the data for efficient access and to bring data in shape, so that algorithms can safely process the data by keeping the meaning.
+In order to analyse time series data it is essential to prepare the raw data for efficient access.
+You have to _'bring data in shape'_, so that algorithms can safely process the data while keeping the real meaning.
+
 
 ### Generate time series using time series models
-Currently we provide example time series of the following type:
+
+Currently we provide example time series generators of the following series types:
+
 1. White noise
 2. Random values (of multiple distributions)
-3. Random values including long term correlations
+3. Random values (of multiple distributions) including long term correlations
 
-### Load time series from IoT metrics stores
-Using a simple telemetry data schema we extract metrics from data stores an align the data points.
-This enables multivariate time series analysis.
+### Load time series from IoT metrics stores.
+Using a standardised _telemetry data schema_ we extract metrics from various time series data stores. 
+We align data points and episodes within the scene context.
+This enables multivariate time series analysis and contextual awareness across multiple domains.
 
-### Load Financial data from Internet
-Since the toolbox is not bound to IoT only, we show examples from financial services.
+### Load Server metrics.
+Reading time series data from metrics stores allow advanced systems analytics.
+This is another typical field of application in the technical context.
+
+### Load Financial data from Internet.
+Since this toolbox is not bound to tech-data only, we show examples from financial services.
 
 ### Load Medical time series data from Internet
 Another typical field of application is medical data analysis. 
