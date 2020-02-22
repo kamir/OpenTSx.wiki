@@ -1,1 +1,1 @@
-## TIP: Tool Improvement Proposals.
+[TIP: Tool Improvement Proposals.]
