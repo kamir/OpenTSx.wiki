@@ -1,4 +1,3 @@
+# Docs
 
-= Docs
-
-= TIP
+# TIP
