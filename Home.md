@@ -1,4 +1,10 @@
-# Welcome to the Hadoop.TS.NG wiki!
+# Welcome to the OpenTSx wiki!
+
+OpenTSx: Streaming Time-Series-Analysis (TSA) for the cloud 
+
+Welcome to the OpenTSx wiki! 
+
+See the sidebar for a list of subjects.
 
 ## Creation of time series datasets
 In order to analyze time series it is essential to prepare the data for efficient access and to bring data in shape, so that algorithms can safely process the data by keeping the meaning.
