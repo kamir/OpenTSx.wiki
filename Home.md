@@ -1,4 +1,4 @@
-# Welcome to the OpenTSx wWiki!
+# Welcome to the OpenTSx Wiki!
 
 OpenTSx: Streaming Time-Series-Analysis (TSA) for the cloud. 
 
